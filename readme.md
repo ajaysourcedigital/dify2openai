@@ -16,6 +16,7 @@ This project converts the Dify API to the OpenAI API format, giving you access t
 
 ### Vercel
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/fatwang2/dify2openai&env=DIFY_API_URL&envDescription=https://api.dify.ai/v1)
+[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=kim-space/dify2openai&type=static&buildCmd=npm+run+build&outputDir=dist)
 
 **Note:** Vercel's serverless functions have a 10-second timeout limit.
 
